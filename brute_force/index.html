@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guitar Chord Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app">
+        <h1>Guitar Chord Finder</h1>
+        <p>Play a chord and let the app identify it.</p>
+
+        <button id="startBtn">Start Microphone</button>
+
+        <div id="status">Microphone is off</div>
+
+        <div class="chord-box">
+            <div class="label">DETECTED CHORD</div>
+            <div id="chord">---</div>
+            <div id="notes">Waiting for audio...</div>
+        </div>
+
+        <p class="hint">
+            For best results, play one clean chord at a time.
+        </p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
